@@ -6,7 +6,7 @@
 
 - ホーム: https://yuitokyouni.github.io/myhp/
 - ABMを試す: https://yuitokyouni.github.io/myhp/abm/
-- 関連するコード: https://yuitokyouni.github.io/myhp/research.html
+- 関連リンク: https://yuitokyouni.github.io/myhp/research.html
 
 ## ページの内容
 
@@ -25,13 +25,13 @@
 
 実験はPyodideでPythonを実行し、Plotlyで図を描きます。初回実行にはCDNから実行環境を読み込む時間がかかります。説明と元コードの閲覧にシミュレーション実行は不要です。モデルの出典、ライセンス、実行上の制約は [abm/README.md](abm/README.md) に記載しています。
 
-「関連するコード」には、financial-abm-lab / lobcoreの紹介・リンクと、研究の問いの詳細を掲載しています。
+「関連リンク」には、financial-abm-lab / lobcoreの紹介・リンクと、研究の問いの詳細、Digital Twin Tokyoへのリンクを掲載しています。
 
 ## ファイル構成
 
 ```text
 index.html                  ホーム
-research.html               関連するコード
+research.html               関連リンク
 education.html              ホームの学歴への転送（旧URL互換）
 skills.html                 ホームのスキルへの転送（旧URL互換）
 assets/style.css            共通の配色・レイアウト・印刷スタイル
